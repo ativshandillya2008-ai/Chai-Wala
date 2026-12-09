@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: #3b2a20;
+    padding: 15px 20 px;
+    text-align: center;
+}
+
+.logo{
+    color: #f5c16c;
+    font-family: Georgia, Serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 18px;
+}
+ .nav-links a{
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid #f5c16c;
+    padding: 1px 5px;
+    border-radius: 20px;
+    margin: 0px 4px;
+ }
+
+ .hero{
+    background-color: #82410c;
+    padding: 60px 0px;
+    text-align: center;
+    color: white;
+ }
+
+ .hero-small{
+    font-style: italic;
+    
+ }
+
+ .hero-title{
+    text-transform: uppercase;
+    font-family: Georgia, serif;
+    padding: 1px 10px;
+    margin: 10px;
+ }
+
+ .hero-text{
+    font-size: 20px;
+    font-family: Georgia, Serif;
+    margin-bottom: 35px;
+ }
+
+ .btn{
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px;
+    border: 1px solid white;
+    color: white;
+    border-radius: 20px;
+    background-color: #3b2a20;
+    font-weight: bold;
+ }
+ .section{
+    text-align: center;
+ }
+
+ .section-title{
+    border-bottom: 2px solid #82410c;
+    max-width: 120px;
+    margin: 50px auto;
+ }
+
+ .about-text{
+    width: 900px;
+    margin: 10px auto;
+    font-size: 20px;
+ }
+
+ #menu{
+    background-color: rgb(192, 165, 165);
+    max-width: 900px;
+    max-height: 500px;
+    margin: 0px auto;
+    overflow-y: scroll;
+ }
+ .card{
+    margin: 10px;
+    height: 250px;
+    width: 250px;
+    background-color: #fff8dc;
+    display: inline-block;
+ }
+
+ .card-icon{
+    height: 75px;
+    width: 75px;
+    background-color: #f5c16c;
+    font-size: 50px;
+    margin: 5px auto;
+    border-radius: 50%;
+    padding-top: 8px;
+    border: 4px dotted rgb(198, 65, 31);
+ }
+ .offer{
+    background-color: #f5c16c;
+    text-align: center;
+ }
+ .offer-text{
+    margin: 20px auto;
+    padding: 8px 8px;
+    border: 4px dotted rgb(144, 76, 11);
+    font-weight: bold;
+ }
+ #reviews .section-title{
+    max-width: 200px;
+ }
+
+ .reviews-box{
+    max-width: 600px;
+    max-height: 200px;
+    background-color: rgb(192, 165, 165);
+    margin: 3px auto;
+    overflow-y: scroll;
+ }
+
+ .reviews-box .review{
+    font-size: 24px;
+    border-left: 4px solid rgb(181, 96, 12);
+    background-color: #FFDEAD;
+    margin: 10px;
+ }
+ 
+
+
+ .info-box{
+    height: 200px;
+    width: 250px;
+    border: 1px solid rgb(196, 125, 60);
+    display: inline-block;
+    background-color: crimson;
+    margin: 15px;
+ }
+
+.footer{
+    text-align: center;
+    margin: 10px auto;
+    padding: 10px 10px;
+    background-color: #f5c16c;
+    border: 5px dotted rgb(178, 58, 11);
+}
